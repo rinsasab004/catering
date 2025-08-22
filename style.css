@@ -1,0 +1,240 @@
+    * {
+        margin: 0px;
+        padding: 0px;
+        /* overflow-x: hidden; */
+
+    }
+
+    body {
+        margin: 0px;
+        overflow-x: hidden;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px;
+        background-color: white;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background-color: rgb(245, 243, 243);
+        z-index: 10;
+    }
+
+    .logo {
+        font-weight: bold;
+
+
+    }
+
+    .logo a {
+        text-decoration: none;
+        color: black;
+        letter-spacing: 3px;
+    }
+
+    a:hover {
+        background-color: gray;
+        padding: 10px;
+    }
+
+    .navbar a {
+        margin-left: 30px;
+        color: black;
+        margin: 30px;
+        text-decoration: none;
+        flex-wrap: wrap;
+
+    }
+
+    .image img {
+        width: 100%;
+        display: block;
+
+
+    }
+
+    .text {
+        position: relative;
+        bottom: 100px;
+        left: 40px;
+        color: gray;
+
+    }
+
+    .image2 {
+
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 50% 50%;
+    }
+
+    .img {
+        margin: 50px;
+    }
+
+    .definition {
+        text-align: center;
+        padding: 20px;
+        margin: 20px;
+        margin-bottom: 100px;
+    }
+
+    .definition h2 {
+        margin-bottom: 71px;
+        letter-spacing: 4px;
+        font-size: 30px;
+        margin-top: 100px;
+        position: relative;
+    }
+
+    .definition h5 {
+        margin-bottom: 30px;
+        font-size: 18px;
+        font-weight: lighter;
+        letter-spacing: 2px;
+    }
+
+    .definition p {
+        text-align: justify;
+        /* margin-bottom: 20px; */
+        margin-top: 20px;
+        letter-spacing: 1px;
+        line-height: 1.8;
+
+    }
+
+    span {
+        color: rgb(173, 169, 169);
+    }
+
+    .image3 {
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 50% 50%;
+    }
+
+    .definition1 {
+        text-align: center;
+        padding: 20px;
+        margin: 40px;
+    }
+
+    .definition1 h2 {
+        margin-bottom: 71px;
+        letter-spacing: 4px;
+        font-size: 30px;
+        margin-top: 100px;
+        position: relative;
+    }
+
+    .definition1 h5 {
+        text-align: left;
+        margin: 10px;
+        letter-spacing: 3px;
+        line-height: 1.8;
+        margin-top: 67px;
+        font-weight: bolder;
+    }
+
+    .definition1 p {
+        text-align: left;
+        margin: 10px;
+        letter-spacing: 1px;
+        line-height: 2;
+        margin-top: 16px;
+    }
+
+    .img1 {
+        margin: 20px;
+        margin-left: 72px;
+    }
+
+    .footer {
+        margin: 50px;
+        /* margin-top: 140px; */
+        margin-bottom: 71px;
+        scroll-margin-top: 100px;
+
+    }
+
+    .footer h1 {
+        margin-bottom: 50px;
+        letter-spacing: 3px;
+    }
+
+    .footer h3 {
+        color: grey;
+        margin-top: 30px;
+    }
+
+    .footer p {
+        margin-top: 30px;
+    }
+
+    .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 30px;
+    }
+
+    .contact-form input {
+        padding: 12px;
+        border: 1px solid black;
+        font-size: 16px;
+        border-radius: 4px;
+        width: 100%;
+        border: none;
+        background: transparent;
+        border-bottom: 2px solid black;
+    }
+
+    .contact-form textarea {
+        padding: 12px;
+        border: 1px solid black;
+        font-size: 16px;
+        border-radius: 4px;
+        width: 100%;
+        border: none;
+        background: transparent;
+        border-bottom: 2px solid black;
+
+    }
+
+    .contact-form button {
+        background-color: gray;
+        color: white;
+        padding: 10px;
+        font-size: 10px;
+        cursor: pointer;
+        border-radius: 4px;
+        width: 150px;
+
+    }
+
+    .contact-form button:hover {
+        background-color: #333;
+    }
+
+    hr {
+        margin: 50px;
+    }
+
+    .footer1 {
+        background-color: ghostwhite;
+        color: black;
+        padding: 20px;
+        text-align: center;
+        height: 50px;
+    }
+
+    .footer1 a {
+        color: black;
+
+    }
+
+    .footer1 p {
+        margin-top: 25px;
+    }
